@@ -19,11 +19,11 @@
 
 | 测试 | 主要证据 | 结论 |
 | --- | --- | --- |
-| T1 | [日间图 v02](examples/output/Cotai_C_Shade_T1_v02.png) | 部分达到 |
-| T2 | [傍晚图 v02](examples/output/Cotai_C_Shade_T2_v02.png) | 部分达到 |
+| T1 | [日间图 v03](examples/output/Cotai_C_Shade_T1_v03.png) | 通过 |
+| T2 | [傍晚图 v03](examples/output/Cotai_C_Shade_T2_v03.png) | 通过 |
 | T3 | [补图响应与缺图核查](tests/test-log.md#t3-缺项处理) | 通过 |
 
-首轮与复测共四张 PNG。完整调用、输出来源、输入及输出校验值见 [测试日志](tests/test-log.md) 和 [校验清单](tests/sha256sums.txt)。两张 v02 存在行人偏高与铺装局部偏移，生成过程也可能带来人物步态或纹理变化。尺寸以白模和平剖图为准。早期试渲染用于解释测试前的参数摸索，见 [日间试渲染日志](references/pilot/Cotai_C_Shade_Day_Pilot_Log.md)。
+首轮、复测与终版共六张 PNG。v03 以 v02 为基础，移除原人物后重新放置精确尺度的两名行人：人物头顶至脚底为 35 px，邻近完整柱身可见高度约 61 px，比例为 57%，满足 55%–60% 目标；铺装边线沿用经原底图复核的边界。完整调用、输出来源、输入及输出校验值见 [测试日志](tests/test-log.md) 和 [校验清单](tests/sha256sums.txt)。尺寸以白模和平剖图为准。早期试渲染用于解释测试前的参数摸索，见 [日间试渲染日志](references/pilot/Cotai_C_Shade_Day_Pilot_Log.md)。
 
 ## 文件来源与课程提交
 
